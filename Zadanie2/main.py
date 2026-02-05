@@ -1,5 +1,5 @@
 import random
-
+#Mateusz Majecki 7860 https://github.com/matsukoshiii/SIS5.git
 
 class PlecakGA:
     def __init__(
